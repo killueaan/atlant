@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Атлант</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="shortcut icon" href="assets/media/images/logo/logo.png" type="image/x-icon">
+    <script src="js/faq.js" defer></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+
+<body>
+    <div class="banner">
+        <header>
+            <div class="container">
+                <div class="header">
+                    <a href="index.html"> <img src="assets/media/images/logo/logo.png" alt="Логотип"></a>
+                    <nav class="icons-all">
+                        <a href="abonements.html">Абонементы</a>
+                        <a href="catalog.html">Спорттовары</a>
+                        <a href="treners.html">Тренеры</a>
+                        <a href="group.html">Групповые тренировки</a>
+                    </nav>
+
+                    <a href="login.html" class="btn">
+                        <img src="assets/media/images/header/user.svg" alt="Вход">
+                        <p>Вход</p>
+                    </a>
+                    <input type="checkbox" id="burger">
+                    <label for="burger" class="burger-label">
+                        <span class="burger-icon"></span>
+                    </label>
+
+                    <nav class="menu">
+                        <div class="icons-nav">
+                            <a href="abonements.html">Абонементы</a>
+                            <a href="catalog.html">Спорттовары</a>
+                            <a href="treners.html">Тренеры</a>
+                            <a href="group.html">Групповые тренировки</a>
+                        </div>
+                    </nav>
+                </div>
+            </div>
+        </header>
+
+
+        <div class="banner-content container">
+            <h1>Мы нацелены на результат, а вы?</h1>
+            <div class="btn">Купить абонемент</div>
+        </div>
+    </div>
+    <div class="offers container mt-150">
+        <div class="title">
+            <h2>Предложение месяца</h2>
+            <h2>от <span>фитнес-клуба Атлант</span></h2>
+        </div>
+        <div class="slider mt-75">
+            <div class="slider-body">
+                <div class="slider-content">
+                    <div class="slider-item active">
+                        <div class="content-slide">
+                            <h2>Осенняя Скидка 10%</h2>
+                            <p>при покупке любого вида абонемента в осенний период
+                                по промокоду ОСЕНЬ</p>
+                        </div>
+                        <img src="assets/media/images/offers/1.png" alt="">
+                    </div>
+                    <div class="slider-item">
+                        <div class="content-slide">
+                            <h2>Молодежная скидка</h2>
+                            <p>тот же полный доступ ко всем услугам фитнес-клуба, только дешевле.</p>
+                        </div>
+                        <img src="assets/media/images/offers/2.png" alt="">
+                    </div>
+                    <div class="slider-item">
+                        <div class="content-slide">
+                            <h2>Молодежная скидка</h2>
+                            <p>тот же полный доступ ко всем услугам фитнес-клуба, только дешевле.</p>
+                        </div>
+                        <img src="assets/media/images/offers/3.png" alt="">
+                    </div>
+                </div>
+            </div>
+            <div class="slider-nav">
+                <div class="dot active"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="bg-test mt-150">
+            <div class="quiz-header">
+                <h1>ОНЛАЙН-ПОДБОР ИДЕАЛЬНОГО АБОНЕМЕНТА</h1>
+                <p>Один вопрос на экран: Пройдите 3 шага. Получите рекомендацию</p>
+                <div class="quiz-progress">
+                    <div class="progress-step active">1</div>
+                    <div class="progress-step">2</div>
+                    <div class="progress-step">3</div>
+                </div>
+            </div>
+
+            <div class="quiz-content">
+                <!-- Вопрос 1 -->
+                <div class="question-container active" id="question1">
+                    <h2 class="question-title">Какой тип занятий вам подходит?</h2>
+                    <div class="options-container">
+                        <div class="option" data-value="gym">
+                            <div class="option-icon">
+                                <i class="fas fa-dumbbell"></i>
+                            </div>
+                            <div class="option-title">Тренажерный зал</div>
+                            <div class="option-description">Самостоятельные тренировки на тренажерах и со свободными
+                                весами</div>
+                        </div>
+                        <div class="option" data-value="group">
+                            <div class="option-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <div class="option-title">Групповые тренировки</div>
+                            <div class="option-description">Занятия в группах под руководством тренера</div>
+                        </div>
+                        <div class="option" data-value="mixed">
+                            <div class="option-icon">
+                                <i class="fas fa-blender"></i>
+                            </div>
+                            <div class="option-title">Смешанный</div>
+                            <div class="option-description">Комбинация тренажерного зала и групповых занятий</div>
+                        </div>
+                    </div>
+                    <div class="quiz-navigation">
+                        <button class="btn btn-prev" disabled>
+                            <i class="fas fa-arrow-left"></i> Назад
+                        </button>
+                        <button class="btn btn-next" id="next1" disabled>
+                            Следующий вопрос <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Вопрос 2 -->
+                <div class="question-container" id="question2">
+                    <h2 class="question-title">Как часто планируете тренироваться?</h2>
+                    <div class="options-container">
+                        <div class="option" data-value="1-2">
+                            <div class="option-icon">
+                                <i class="fas fa-calendar-week"></i>
+                            </div>
+                            <div class="option-title">1-2 раза в неделю</div>
+                            <div class="option-description">Для поддержания формы и легкой активности</div>
+                        </div>
+                        <div class="option" data-value="3-4">
+                            <div class="option-icon">
+                                <i class="fas fa-calendar-alt"></i>
+                            </div>
+                            <div class="option-title">3-4 раза в неделю</div>
+                            <div class="option-description">Для регулярных тренировок и прогресса</div>
+                        </div>
+                        <div class="option" data-value="5+">
+                            <div class="option-icon">
+                                <i class="fas fa-running"></i>
+                            </div>
+                            <div class="option-title">5+ раз в неделю</div>
+                            <div class="option-description">Для интенсивных тренировок и быстрых результатов</div>
+                        </div>
+                    </div>
+                    <div class="quiz-navigation">
+                        <button class="btn btn-prev" id="prev2">
+                            <i class="fas fa-arrow-left"></i> Назад
+                        </button>
+                        <button class="btn btn-next" id="next2" disabled>
+                            Следующий вопрос <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Вопрос 3 -->
+                <div class="question-container" id="question3">
+                    <h2 class="question-title">Какой результат для вас приоритетен?</h2>
+                    <div class="options-container">
+                        <div class="option" data-value="weight">
+                            <div class="option-icon">
+                                <i class="fas fa-weight"></i>
+                            </div>
+                            <div class="option-title">Снижение веса</div>
+                            <div class="option-description">Похудение и улучшение рельефа тела</div>
+                        </div>
+                        <div class="option" data-value="muscle">
+                            <div class="option-icon">
+                                <i class="fas fa-user-plus"></i>
+                            </div>
+                            <div class="option-title">Набор мышечной массы</div>
+                            <div class="option-description">Увеличение объема и силы мышц</div>
+                        </div>
+                        <div class="option" data-value="health">
+                            <div class="option-icon">
+                                <i class="fas fa-heartbeat"></i>
+                            </div>
+                            <div class="option-title">Укрепление здоровья</div>
+                            <div class="option-description">Общее оздоровление и поддержание тонуса</div>
+                        </div>
+                    </div>
+                    <div class="quiz-navigation">
+                        <button class="btn btn-prev" id="prev3">
+                            <i class="fas fa-arrow-left"></i> Назад
+                        </button>
+                        <button class="btn btn-next" id="next3" disabled>
+                            Получить рекомендацию <i class="fas fa-check"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="result-container" id="result">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        (function () {
+            const plans = [
+                {
+                    id: 'standard',
+                    name: 'СТАНДАРТ',
+                    duration: '1 месяц',
+                    price: 1700,
+                    tags: ['gym', '1-2', 'weight', 'health'],
+                    features: ['Тренажёрный зал', 'Анализ состава тела InBody'],
+                    description: 'Идеально для начинающих и тех, кто хочет поддерживать форму'
+                },
+                {
+                    id: 'optimal',
+                    name: 'ОПТИМАЛЬНЫЙ',
+                    price: 2500,
+                    tags: ['gym', 'group', 'mixed', '3-4', 'weight', 'muscle', 'health'],
+                    features: ['Тренажёрный зал', 'Анализ состава тела InBody', 'Групповые занятия', '2 персональные тренировки'],
+                    description: 'Сбалансированный вариант для регулярных тренировок'
+                },
+                {
+                    id: 'premium',
+                    name: 'ПРЕМИУМ',
+                    price: 2900,
+                    tags: ['gym', 'group', 'mixed', '5+', 'muscle', 'health', 'weight'],
+                    features: ['Тренажёрный зал', 'Анализ состава тела InBody', 'Все групповые занятия', 'Персональные тренировки', 'SPA-зона'],
+                    description: 'Максимальные возможности для достижения лучших результатов'
+                },
+            ];
+
+            const progressSteps = document.querySelectorAll('.progress-step');
+            const questionContainers = document.querySelectorAll('.question-container');
+            const options = document.querySelectorAll('.option');
+            const resultContainer = document.getElementById('result');
+
+            const next1 = document.getElementById('next1');
+            const next2 = document.getElementById('next2');
+            const next3 = document.getElementById('next3');
+            const prev2 = document.getElementById('prev2');
+            const prev3 = document.getElementById('prev3');
+
+            const userAnswers = {
+                type: null,
+                frequency: null,
+                goal: null
+            };
+
+            options.forEach(option => {
+                option.addEventListener('click', function () {
+                    const parent = this.closest('.options-container');
+                    const siblings = parent.querySelectorAll('.option');
+                    siblings.forEach(sibling => {
+                        sibling.classList.remove('selected');
+                    });
+
+                    this.classList.add('selected');
+
+                    const questionId = this.closest('.question-container').id;
+                    const value = this.getAttribute('data-value');
+
+                    if (questionId === 'question1') {
+                        userAnswers.type = value;
+                        next1.disabled = false;
+                    } else if (questionId === 'question2') {
+                        userAnswers.frequency = value;
+                        next2.disabled = false;
+                    } else if (questionId === 'question3') {
+                        userAnswers.goal = value;
+                        next3.disabled = false;
+                    }
+                });
+            });
+
+            next1.addEventListener('click', function () {
+                if (validateStep('question1')) {
+                    showQuestion('question2');
+                    updateProgress(2);
+                }
+            });
+
+            next2.addEventListener('click', function () {
+                if (validateStep('question2')) {
+                    showQuestion('question3');
+                    updateProgress(3);
+                }
+            });
+
+            next3.addEventListener('click', function () {
+                if (validateStep('question3')) {
+                    const bestPlan = selectBestPlan(plans, userAnswers);
+                    renderPlan(bestPlan, userAnswers);
+                    showResult();
+                    updateProgress(4);
+                }
+            });
+
+            // Навигация назад
+            prev2.addEventListener('click', function () {
+                showQuestion('question1');
+                updateProgress(1);
+            });
+
+            prev3.addEventListener('click', function () {
+                showQuestion('question2');
+                updateProgress(2);
+            });
+
+            // Функции навигации
+            function showQuestion(questionId) {
+                questionContainers.forEach(container => {
+                    container.classList.remove('active');
+                });
+                document.getElementById(questionId).classList.add('active');
+                resultContainer.style.display = 'none';
+            }
+
+            function showResult() {
+                questionContainers.forEach(container => {
+                    container.classList.remove('active');
+                });
+                resultContainer.style.display = 'block';
+            }
+
+            function validateStep(questionId) {
+                const container = document.getElementById(questionId);
+                const selectedOption = container.querySelector('.option.selected');
+
+                if (!selectedOption) {
+                    alert('Пожалуйста, выберите один из вариантов ответа');
+                    return false;
+                }
+                return true;
+            }
+
+            function updateProgress(step) {
+                progressSteps.forEach((progressStep, index) => {
+                    if (index < step) {
+                        progressStep.classList.add('active');
+                    } else {
+                        progressStep.classList.remove('active');
+                    }
+                });
+            }
+
+            function selectBestPlan(plans, answers) {
+                return plans
+                    .map(plan => ({
+                        plan: plan,
+                        score: scorePlan(plan, answers)
+                    }))
+                    .sort((a, b) => b.score - a.score)[0].plan;
+            }
+
+            function scorePlan(plan, answers) {
+                let score = 0;
+
+                if (plan.id === 'standard') {
+                    if (answers.frequency === '1-2') score += 3;
+                    if (answers.type === 'gym') score += 2;
+                    if (answers.goal === 'health' || answers.goal === 'weight') score += 2;
+                }
+
+                if (plan.id === 'optimal') {
+                    // Оптимальный для регулярных тренировок со смешанным типом
+                    if (answers.frequency === '3-4') score += 3;
+                    if (answers.type === 'mixed') score += 3;
+                    if (answers.type === 'group') score += 2;
+                    if (answers.goal === 'weight' || answers.goal === 'muscle') score += 2;
+                }
+                if (plan.id === 'premium') {
+                    if (answers.frequency === '5+') score += 3;
+                    if (answers.type === 'mixed') score += 2;
+                    if (answers.type === 'group') score += 2;
+                    score += 1;
+                }
+
+                if (plan.tags.includes(answers.type)) score += 1;
+                if (plan.tags.includes(answers.frequency)) score += 1;
+                if (plan.tags.includes(answers.goal)) score += 1;
+
+                return score;
+            }
+
+            function renderPlan(plan, answers) {
+                resultContainer.innerHTML = `
+                <div class="result-icon">
+                    <i class="fas fa-trophy"></i>
+                </div>
+                <h2 class="result-title">Ваш идеальный абонемент найден!</h2>
+                <p class="result-description">${plan.description}</p>
+
+                <div class="result-details">
+                    <h3>Рекомендуемый абонемент: <span class="subscription-name">${plan.name}</span></h3>
+                    <div class="plan-price">${plan.price.toLocaleString('ru-RU')} ₽</div>
+                    <ul class="plan-features">
+                        ${plan.features.map(feature => `<li> ${feature}</li>`).join('')}
+                    </ul>
+                    <div class="plan-hint">
+                        Учтены: тип — <strong>${labelType(answers.type)}</strong>, 
+                        частота — <strong>${labelFrequency(answers.frequency)}</strong>, 
+                        цель — <strong>${labelGoal(answers.goal)}</strong>
+                    </div>
+                </div>
+
+                <div class="finder-actions">
+                    <button class="btn btn-restart" id="restart">
+                        <i class="fas fa-redo"></i> Пройти тест заново
+                    </button>
+                </div>
+            `;
+
+                const restartBtn = resultContainer.querySelector('#restart');
+                restartBtn.addEventListener('click', function () {
+                    userAnswers.type = null;
+                    userAnswers.frequency = null;
+                    userAnswers.goal = null;
+
+                    options.forEach(option => {
+                        option.classList.remove('selected');
+                    });
+
+                    next1.disabled = true;
+                    next2.disabled = true;
+                    next3.disabled = true;
+
+                    showQuestion('question1');
+                    updateProgress(1);
+                });
+            }
+
+            function labelType(type) {
+                const types = {
+                    'gym': 'тренажерный зал',
+                    'group': 'групповые тренировки',
+                    'mixed': 'смешанный'
+                };
+                return types[type] || type;
+            }
+
+            function labelFrequency(frequency) {
+                const frequencies = {
+                    '1-2': '1-2 раза в неделю',
+                    '3-4': '3-4 раза в неделю',
+                    '5+': '5+ раз в неделю'
+                };
+                return frequencies[frequency] || frequency;
+            }
+
+            function labelGoal(goal) {
+                const goals = {
+                    'weight': 'снижение веса',
+                    'muscle': 'набор массы',
+                    'health': 'укрепление здоровья'
+                };
+                return goals[goal] || goal;
+            }
+
+        })();
+    </script>
+
+    <div class="abonements-block container mt-150">
+        <h2>Выбери свою <span>силу</span>!</h2>
+        <div class="abonements-cards mt-75">
+            <div class="abon-card">
+                <h2>Стартовый</h2>
+                <div class="abon-content">
+                    <div class="opport">
+                        <p>доступ для друзей</p>
+                        <p>семейный доступ</p>
+                        <p>тренажерный зал</p>
+                        <p>анализ состава тела InBody</p>
+                        <p>бесплатные тренировки с тренером</p>
+                        <p>групповые занятия</p>
+                        <p>SPA-зона</p>
+                    </div>
+                    <div class="price-abon">
+                        <p>Стоимость за месяц</p>
+                        <h3>1700 ₽</h3>
+                    </div>
+                    <div class="btn">ОФОРМИТЬ</div>
+                </div>
+            </div>
+            <div class="podsvet">
+                <div class="podsvet-block"></div>
+                <div class="abon-card">
+                    <p class="prem">лучший выбор</p>
+                    <h2>Премиум</h2>
+                    <div class="abon-content">
+                        <div class="opport">
+                            <p>доступ для друзей</p>
+                            <p>семейный доступ</p>
+                            <p>тренажерный зал</p>
+                            <p>анализ состава тела InBody</p>
+                            <p>бесплатные тренировки с тренером</p>
+                            <p>групповые занятия</p>
+                            <p>SPA-зона</p>
+                        </div>
+                        <div class="price-abon">
+                            <p>Стоимость за месяц</p>
+                            <h3>2900 ₽</h3>
+                        </div>
+                        <div class="btn">ОФОРМИТЬ</div>
+                    </div>
+                </div>
+            </div>
+            <div class="abon-card">
+                <h2>Оптимальный</h2>
+                <div class="abon-content">
+                    <div class="opport">
+                        <p>доступ для друзей</p>
+                        <p>семейный доступ</p>
+                        <p>тренажерный зал</p>
+                        <p>анализ состава тела InBody</p>
+                        <p>бесплатные тренировки с тренером</p>
+                        <p>групповые занятия</p>
+                        <p>SPA-зона</p>
+                    </div>
+                    <div class="price-abon">
+                        <p>Стоимость за месяц</p>
+                        <h3>2500 ₽</h3>
+                    </div>
+                    <div class="btn">ОФОРМИТЬ</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="faq container mt-150">
+        <h2>Вопрос-ответ</h2>
+        <div class="faq-item mt-75">
+            <div class="faq-summary">
+                Какие у вас часы работы? </div>
+            <div class="faq-details">
+                <p>Мы работаем с 7:00 до 23:00 с понедельника по пятницу и с 9:00 до 22:00 в субботу и воскресенье.</p>
+            </div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-summary">
+                Есть ли у вас душевые, раздевалки и камеры хранения? </div>
+            <div class="faq-details">
+                <p>Да, в вашем распоряжении просторные раздевалки с душевыми кабинами, фенами и бесплатными закрытыми
+                    камерами хранения.</p>
+            </div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-summary">
+                Есть ли у вас групповые занятия? </div>
+            <div class="faq-details">
+                <p>Да, мы проводим 4 вида групповых занятий в неделю, включая йогу, пилатес, функциональный тренинг,
+                    кардио.</p>
+            </div>
+        </div>
+    </div>
+    <footer class="mt-75">
+        <div class="footer container">
+            <nav>
+                <a href="abonements.html">Абонементы</a>
+                <a href="catalog.html">Спорттовары</a>
+                <a href="treners.html">Тренеры</a>
+                <a href="group.html">Групповые тренировки</a>
+            </nav>
+            <nav>
+                <a href="abonements.html">Специальные предложения</a>
+                <a href="catalog.html">Документы</a>
+                <a href="treners.html">Онлайн-подбор абонемента</a>
+            </nav>
+            <div class="right-f">
+                <div class="logo"><img src="assets/media/images/logo/logo.png" alt=""></div>
+                <h3>8 (999) 666 55 44 </h3>
+                <p>круглосуточный телефон call-центра</p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
